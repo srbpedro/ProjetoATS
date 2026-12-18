@@ -1,42 +1,15 @@
 # ProjetoATS
-Projeto no âmbito da UC Análise e Testes de Software
 
-# <p style="text-align: center;">To Do</p>
+Analysis of Java programs by:
+- Unitary testing - *JUnit*
+- Code coverage - *JaCoCo*
+- Automated test generation - *EvoSuite, Python Hypothesis, Gemini 2.5 Pro, GPT 4.1, Claude Sonnet 4*
+- Mutation testing - *PIT*
+- Property-based testing - *Jqwik*
 
-## Plano de ATS:
+Developed in 2025 for the Software Testing and Analysis unit during Software Engineering BSc @ UMinho.
 
-- [x] Refactor dos projetos para Maven
-
-### Projeto1:
-
-- [x] Fazer testes unitários dos MODELOS (Classes abstratas são sempre testadas através das subclasses btw).
-- [x] Usar EvoSuite para geração de testes automáticos.
-- [x] Analisar cobertura dos testes (isto será mais para o relatório).
-- [x] Usar PIT para criar mutantes.
-- [ ] Usar Quickcheck ou Hypothesis para criar generators.
-
-### ProjetoPOO:
-
-- [x] Fazer testes unitários dos MODELOS (Classes abstratas são sempre testadas através das subclasses btw).
-- [x] Usar EvoSuite para geração de testes automáticos.
-- [x] Analisar cobertura dos testes (isto será mais para o relatório).
-- [x] Usar PIT para criar mutantes.
-- [ ] Usar Quickcheck ou Hypothesis para criar generators.
-
-### Projeto2:
-
-- [x] Fazer testes unitários dos MODELOS (Classes abstratas são sempre testadas através das subclasses btw).
-- [ ] Usar EvoSuite para geração de testes automáticos.
-- [x] Analisar cobertura dos testes (isto será mais para o relatório).
-- [x] Usar PIT para criar mutantes.
-- [ ] Usar Quickcheck ou Hypothesis para criar generators.
-
-### Extras
-
-- [x] Usar Maven para correr os testes e etc....
-- [x] Utilizar LLMs para geração de testes
-- [x] Usar uma ferramenta de property based testing de Java (jqwik)
-
-### Relatório
-
-- [ ] Relatório
+Team:
+- [Pedro Ferreira](https://github.com/srbpedro)
+- [Gustavo Barros](https://github.com/gustavobarros24)
+- [Enzo Vieira](https://github.com/EnzoVieira)
